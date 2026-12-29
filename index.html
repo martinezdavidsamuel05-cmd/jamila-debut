@@ -1,0 +1,2142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Royal Debut of Jamila Francesca Catubay</title>
+    <meta
+      name="claude:search"
+      content="A royal red and champagne gold 18th birthday debut invitation website. Guests open a 3D envelope, then scroll through a countdown, calendar, venue, program timeline, dress code, the 18 traditions, gallery, FAQ, and an RSVP form. Luxury ballroom look with gold ornaments and floating sparkles."
+    />
+    <meta
+      name="description"
+      content="You are cordially invited to the Royal Debut of Jamila Francesca Catubay — January 24, 2027."
+    />
+    <meta name="theme-color" content="#430711" />
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+    <!-- Marks that JavaScript is running (used by style.css for the sealed intro + reveal animations) -->
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!--
+    Tailwind CSS — Play CDN (DEVELOPMENT / PROTOTYPING ONLY).
+    For production, build a static CSS file instead (see README.md → "Production Tailwind build").
+  -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.3.5"></script>
+    <style type="text/tailwindcss">
+      @theme {
+        --color-royal: #670d19;
+        --color-burgundy: #430711;
+        --color-velvet: #8b1727;
+        --color-champagne: #d6b46a;
+        --color-antique: #b08d45;
+        --color-ivory: #fff8ec;
+        --color-cream: #f6ebdd;
+        --color-night: #1b090d;
+        --font-display: "Playfair Display", Georgia, serif;
+        --font-royal: "Cinzel", Georgia, serif;
+        --font-body: "Poppins", system-ui, sans-serif;
+        --font-script: "Great Vibes", cursive;
+      }
+    </style>
+
+    <!-- Custom styles (3D, animations, ornaments) -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Lucide icons -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/lucide@1.92.0/dist/umd/lucide.min.js"
+      defer
+    ></script>
+    <!-- Site logic -->
+    <script src="script.js" defer></script>
+  </head>
+
+  <body class="font-body text-cream antialiased">
+    <!-- ===== Reusable SVG ornaments (used with <use href="#...">) ===== -->
+    <svg
+      width="0"
+      height="0"
+      class="absolute"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <defs>
+        <linearGradient id="goldStroke" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#F5E3A8" />
+          <stop offset=".5" stop-color="#D6B46A" />
+          <stop offset="1" stop-color="#B08D45" />
+        </linearGradient>
+        <linearGradient id="gateBarGold" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#7D5C21" />
+          <stop offset="0.28" stop-color="#D6B46A" />
+          <stop offset="0.5" stop-color="#F9EBC0" />
+          <stop offset="0.72" stop-color="#C8A252" />
+          <stop offset="1" stop-color="#6F4F1B" />
+        </linearGradient>
+        <linearGradient id="gateFrameGold" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#F9EBC0" />
+          <stop offset="0.25" stop-color="#D6B46A" />
+          <stop offset="0.52" stop-color="#8B6624" />
+          <stop offset="0.78" stop-color="#EDD393" />
+          <stop offset="1" stop-color="#9A7530" />
+        </linearGradient>
+        <linearGradient id="gatePanelFill" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#5E0F1B" stop-opacity="0.72" />
+          <stop offset="0.5" stop-color="#3A0710" stop-opacity="0.86" />
+          <stop offset="1" stop-color="#220409" stop-opacity="0.95" />
+        </linearGradient>
+      </defs>
+      <!-- Reusable half-door artwork for the 3D Golden Palace Gate (left door; mirrored for right) -->
+      <symbol id="gate-door-half" viewBox="0 0 180 480">
+        <!-- Subtle lower velvet-metal kick plate -->
+        <rect x="10" y="418" width="162" height="52" fill="url(#gatePanelFill)" />
+        <!-- Semi-translucent bevel glass tint behind bars so the portrait peeks through -->
+        <path
+          d="M 10 418 L 10 180 A 170 170 0 0 1 180 10 L 180 418 Z"
+          fill="#26060C"
+          fill-opacity="0.34"
+        />
+
+        <!-- Upper fanlight radial gold bars -->
+        <g stroke="url(#gateBarGold)" stroke-linecap="round">
+          <line x1="176" y1="180" x2="54" y2="88" stroke-width="3.2" />
+          <line x1="176" y1="180" x2="90" y2="42" stroke-width="3.2" />
+          <line x1="176" y1="180" x2="132" y2="18" stroke-width="3.2" />
+        </g>
+
+        <!-- Vertical fluted palace gate bars -->
+        <g>
+          <rect x="43" y="82" width="6" height="384" fill="url(#gateBarGold)" />
+          <rect x="75" y="49" width="6" height="417" fill="url(#gateBarGold)" />
+          <rect x="107" y="30" width="6" height="436" fill="url(#gateBarGold)" />
+          <rect x="139" y="18" width="6" height="448" fill="url(#gateBarGold)" />
+        </g>
+
+        <!-- Curved inner arch ring -->
+        <path
+          d="M 70 180 A 110 110 0 0 1 176 70"
+          fill="none"
+          stroke="url(#gateFrameGold)"
+          stroke-width="6.5"
+        />
+        <path
+          d="M 70 180 A 110 110 0 0 1 176 70"
+          fill="none"
+          stroke="#FFF5D6"
+          stroke-opacity="0.45"
+          stroke-width="1.2"
+        />
+        <!-- Upper arch inner scalloped arc -->
+        <path
+          d="M 32 180 A 148 148 0 0 1 176 32"
+          fill="none"
+          stroke="url(#gateBarGold)"
+          stroke-width="2.6"
+          stroke-dasharray="2 0"
+        />
+
+        <!-- Decorative scrollwork in upper arch -->
+        <g fill="none" stroke="url(#gateFrameGold)" stroke-width="2.3" stroke-linecap="round">
+          <path d="M 34 156 C 46 130, 74 134, 72 158 C 70 172, 54 174, 52 162" />
+          <path d="M 88 94 C 102 72, 130 74, 128 96 C 126 110, 110 112, 108 100" />
+          <path d="M 136 52 C 148 34, 168 38, 166 56 C 164 68, 152 68, 150 58" />
+        </g>
+
+        <!-- Horizontal ornate lock rails -->
+        <g>
+          <rect x="8" y="176" width="166" height="9" fill="url(#gateFrameGold)" />
+          <rect x="8" y="178" width="166" height="1.5" fill="#FFF7DE" fill-opacity="0.65" />
+          <rect x="8" y="326" width="166" height="11" fill="url(#gateFrameGold)" />
+          <rect x="8" y="328.5" width="166" height="1.5" fill="#FFF7DE" fill-opacity="0.6" />
+          <rect x="8" y="413" width="166" height="9" fill="url(#gateFrameGold)" />
+          <rect x="8" y="415" width="166" height="1.4" fill="#FFF7DE" fill-opacity="0.6" />
+        </g>
+
+        <!-- Center grand arabesque S-scroll filigree -->
+        <g fill="none" stroke="url(#gateFrameGold)" stroke-linecap="round">
+          <path d="M 22 204 C 66 202, 46 254, 94 256 C 138 258, 128 206, 166 208" stroke-width="3.2" />
+          <path d="M 22 308 C 66 310, 46 258, 94 256 C 138 254, 128 306, 166 304" stroke-width="3.2" />
+          <path d="M 38 228 C 52 214, 72 222, 68 238 C 64 250, 46 248, 44 238" stroke-width="2" />
+          <path d="M 38 284 C 52 298, 72 290, 68 274 C 64 262, 46 264, 44 274" stroke-width="2" />
+          <path d="M 118 228 C 132 214, 152 222, 148 238 C 144 250, 126 248, 124 238" stroke-width="2" />
+          <path d="M 118 284 C 132 298, 152 290, 148 274 C 144 262, 126 264, 124 274" stroke-width="2" />
+        </g>
+
+        <!-- Lower panel filigree -->
+        <g fill="none" stroke="url(#gateFrameGold)" stroke-width="2.3" stroke-linecap="round">
+          <path d="M 24 352 C 56 346, 74 374, 94 374 C 114 374, 132 346, 164 352" />
+          <path d="M 24 396 C 56 402, 74 374, 94 374 C 114 374, 132 402, 164 396" />
+          <circle cx="94" cy="374" r="10" stroke-width="2.6" />
+          <circle cx="94" cy="374" r="4" fill="url(#gateFrameGold)" stroke="none" />
+        </g>
+
+        <!-- Kick plate diamond lattice -->
+        <g fill="none" stroke="url(#gateFrameGold)" stroke-opacity="0.72" stroke-width="1.6">
+          <path d="M 28 444 L 46 426 L 64 444 L 46 462 Z" />
+          <path d="M 76 444 L 94 426 L 112 444 L 94 462 Z" />
+          <path d="M 124 444 L 142 426 L 160 444 L 142 462 Z" />
+        </g>
+        <g fill="#F5E3A8">
+          <circle cx="46" cy="444" r="2.6" />
+          <circle cx="94" cy="444" r="2.6" />
+          <circle cx="142" cy="444" r="2.6" />
+        </g>
+
+        <!-- Rosette studs on horizontal rail intersections -->
+        <g fill="#F9EBC0" stroke="#7D5C21" stroke-width="1">
+          <circle cx="46" cy="180.5" r="4.2" />
+          <circle cx="78" cy="180.5" r="4.2" />
+          <circle cx="110" cy="180.5" r="4.2" />
+          <circle cx="142" cy="180.5" r="4.2" />
+          <circle cx="46" cy="331.5" r="4.6" />
+          <circle cx="78" cy="331.5" r="4.6" />
+          <circle cx="110" cy="331.5" r="4.6" />
+          <circle cx="142" cy="331.5" r="4.6" />
+        </g>
+
+        <!-- Decorative spear finials peeking above lower lock rail -->
+        <g fill="url(#gateFrameGold)">
+          <path d="M 46 164 L 51 174 L 46 177 L 41 174 Z" />
+          <path d="M 78 164 L 83 174 L 78 177 L 73 174 Z" />
+          <path d="M 110 164 L 115 174 L 110 177 L 105 174 Z" />
+          <path d="M 142 164 L 147 174 L 142 177 L 137 174 Z" />
+        </g>
+
+        <!-- Outer sculpted gold door frame + center meeting stile -->
+        <path
+          d="M 5 475 L 5 180 A 175 175 0 0 1 180 5"
+          fill="none"
+          stroke="url(#gateFrameGold)"
+          stroke-width="10"
+        />
+        <line x1="0" y1="475" x2="180" y2="475" stroke="url(#gateFrameGold)" stroke-width="10" />
+        <path
+          d="M 14 466 L 14 180 A 166 166 0 0 1 180 14"
+          fill="none"
+          stroke="#FFF5D6"
+          stroke-opacity="0.55"
+          stroke-width="1.3"
+        />
+        <!-- Heavy center meeting bar -->
+        <rect x="171" y="0" width="9" height="480" fill="url(#gateBarGold)" />
+        <line x1="179.4" y1="0" x2="179.4" y2="480" stroke="#3B2508" stroke-opacity="0.7" stroke-width="1.2" />
+      </symbol>
+      <symbol id="orn-flourish" viewBox="0 0 240 32">
+        <g
+          fill="none"
+          stroke="url(#goldStroke)"
+          stroke-width="1.4"
+          stroke-linecap="round"
+        >
+          <path d="M120 6 L128 16 L120 26 L112 16 Z" fill="url(#goldStroke)" />
+          <path
+            d="M104 16 C92 4 76 4 70 14 C66 22 76 26 80 20 C83 15 78 11 74 14"
+          />
+          <path
+            d="M136 16 C148 4 164 4 170 14 C174 22 164 26 160 20 C157 15 162 11 166 14"
+          />
+          <path d="M70 16 L8 16" />
+          <path d="M170 16 L232 16" />
+          <circle cx="4" cy="16" r="2" fill="url(#goldStroke)" />
+          <circle cx="236" cy="16" r="2" fill="url(#goldStroke)" />
+          <path d="M96 16 C90 24 84 28 76 28" />
+          <path d="M144 16 C150 24 156 28 164 28" />
+        </g>
+      </symbol>
+      <symbol id="orn-corner" viewBox="0 0 80 80">
+        <g
+          fill="none"
+          stroke="url(#goldStroke)"
+          stroke-width="1.6"
+          stroke-linecap="round"
+        >
+          <path d="M4 76 L4 4 L76 4" />
+          <path d="M12 68 L12 12 L68 12" stroke-opacity=".6" />
+          <path
+            d="M12 12 C28 14 36 22 38 38 C22 36 14 28 12 12 Z"
+            fill="url(#goldStroke)"
+            fill-opacity=".25"
+          />
+          <circle cx="4" cy="4" r="3" fill="url(#goldStroke)" />
+          <path d="M24 4 C24 10 20 14 14 14" />
+          <path d="M4 24 C10 24 14 20 14 14" />
+          <circle cx="46" cy="46" r="2.4" fill="url(#goldStroke)" />
+        </g>
+      </symbol>
+      <symbol id="orn-crown" viewBox="0 0 64 40">
+        <path
+          d="M6 34 L10 10 L22 22 L32 4 L42 22 L54 10 L58 34 Z"
+          fill="url(#goldStroke)"
+        />
+        <rect
+          x="6"
+          y="35"
+          width="52"
+          height="4"
+          rx="2"
+          fill="url(#goldStroke)"
+        />
+        <circle cx="10" cy="9" r="3" fill="#F5E3A8" />
+        <circle cx="32" cy="3.5" r="3" fill="#F5E3A8" />
+        <circle cx="54" cy="9" r="3" fill="#F5E3A8" />
+      </symbol>
+    </svg>
+
+    <!-- Floating gold particles -->
+    <canvas id="particles" aria-hidden="true"></canvas>
+    <!-- Gold curtain used for page-entry transitions -->
+    <div id="curtain" class="curtain" aria-hidden="true"></div>
+
+    <!-- ===================== NAVIGATION ===================== -->
+    <header id="site-nav" class="site-nav" aria-label="Main navigation">
+      <nav
+        class="mx-auto flex max-w-7xl items-center justify-between px-5 py-3"
+      >
+        <a href="#welcome" class="brand" aria-label="Back to welcome">
+          <svg class="h-5 w-8" aria-hidden="true">
+            <use href="#orn-crown" />
+          </svg>
+          <span class="font-royal tracking-[0.25em]">Jamila ✦ 18</span>
+        </a>
+        <ul class="hidden items-center gap-6 xl:flex">
+          <li><a class="nav-link" href="#welcome">Welcome</a></li>
+          <li><a class="nav-link" href="#countdown">Countdown</a></li>
+          <li><a class="nav-link" href="#venue">Venue</a></li>
+          <li><a class="nav-link" href="#details">Details</a></li>
+          <li><a class="nav-link" href="#program">Program</a></li>
+          <li><a class="nav-link" href="#dresscode">Attire</a></li>
+          <li><a class="nav-link" href="#traditions">Traditions</a></li>
+          <li><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li><a class="nav-link" href="#faq">FAQ</a></li>
+          <li><a class="btn-gold btn-sm" href="#rsvp">RSVP</a></li>
+        </ul>
+        <button
+          id="nav-toggle"
+          class="nav-toggle xl:hidden"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Open menu"
+        >
+          <i data-lucide="menu"></i>
+        </button>
+      </nav>
+      <div id="mobile-menu" class="mobile-menu xl:hidden">
+        <ul class="flex flex-col gap-1 px-6 pb-6 pt-2">
+          <li><a class="nav-link block py-2" href="#welcome">Welcome</a></li>
+          <li>
+            <a class="nav-link block py-2" href="#countdown"
+              >Countdown &amp; Calendar</a
+            >
+          </li>
+          <li>
+            <a class="nav-link block py-2" href="#venue"
+              >Venue &amp; Directions</a
+            >
+          </li>
+          <li>
+            <a class="nav-link block py-2" href="#details">Event Details</a>
+          </li>
+          <li>
+            <a class="nav-link block py-2" href="#program">Program Flow</a>
+          </li>
+          <li>
+            <a class="nav-link block py-2" href="#dresscode">Dress Code</a>
+          </li>
+          <li>
+            <a class="nav-link block py-2" href="#traditions"
+              >The 18 Traditions</a
+            >
+          </li>
+          <li><a class="nav-link block py-2" href="#gallery">Gallery</a></li>
+          <li><a class="nav-link block py-2" href="#faq">FAQ</a></li>
+          <li>
+            <a class="nav-link block py-2" href="#message"
+              >A Message from Jamila</a
+            >
+          </li>
+          <li><a class="nav-link block py-2" href="#gifts">Gift Ideas</a></li>
+          <li class="pt-3">
+            <a class="btn-gold w-full justify-center" href="#rsvp"
+              >Kindly RSVP</a
+            >
+          </li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- ===================== 1. HERO — THE ROYAL INVITATION ===================== -->
+    <section id="hero" class="hero" aria-label="The Royal Invitation">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <svg
+        class="hero__corner hero__corner--tl"
+        data-parallax="0.12"
+        aria-hidden="true"
+      >
+        <use href="#orn-corner" />
+      </svg>
+      <svg
+        class="hero__corner hero__corner--tr"
+        data-parallax="0.12"
+        aria-hidden="true"
+      >
+        <use href="#orn-corner" />
+      </svg>
+      <svg
+        class="hero__corner hero__corner--bl"
+        data-parallax="-0.06"
+        aria-hidden="true"
+      >
+        <use href="#orn-corner" />
+      </svg>
+      <svg
+        class="hero__corner hero__corner--br"
+        data-parallax="-0.06"
+        aria-hidden="true"
+      >
+        <use href="#orn-corner" />
+      </svg>
+
+      <div class="hero__content relative z-10">
+        <div class="hero__header">
+          <svg class="hero__crown hero-in" style="--d: 0ms" aria-hidden="true">
+            <use href="#orn-crown" />
+          </svg>
+          <p class="hero__eyebrow eyebrow hero-in" style="--d: 100ms">
+            An Eighteenth Celebration
+          </p>
+          <h1 class="hero__title flex flex-col items-center">
+            <span
+              class="hero__subtitle hero-in font-display italic text-cream/90"
+              style="--d: 250ms"
+              >The Crowned Chapter of</span
+            >
+            <span
+              class="hero-in hero-name font-script gold-text"
+              style="--d: 400ms"
+              >Jamila Francesca Catubay</span
+            >
+          </h1>
+          <svg
+            class="hero__flourish hero-in w-56 sm:w-72"
+            style="--d: 550ms"
+            aria-hidden="true"
+          >
+            <use href="#orn-flourish" />
+          </svg>
+          <p
+            class="hero__tagline hero-in max-w-md font-display italic text-cream/80"
+            style="--d: 650ms"
+          >
+            An evening of grace, elegance, and unforgettable memories.
+          </p>
+        </div>
+
+        <!-- Golden Palace Gate framing the bigger Portrait -->
+        <div class="gate-stage hero-in" style="--d: 750ms">
+          <div class="gate-stage__slot">
+            <div id="golden-gate" class="golden-gate" data-state="closed">
+              <span class="gate__ambient-glow" aria-hidden="true"></span>
+              <svg class="gate__arch-crown" aria-hidden="true">
+                <use href="#orn-crown" />
+              </svg>
+              <span class="gate__pillar gate__pillar--left" aria-hidden="true"></span>
+              <span class="gate__pillar gate__pillar--right" aria-hidden="true"></span>
+
+              <!-- Bigger Arched Portrait Frame proportionalized with the Golden Gate -->
+              <div class="portrait-frame">
+                <div class="portrait-frame__inner">
+                  <!-- REPLACE: put your photo in assets/images/ and change the src below (e.g. assets/images/portrait.jpg) -->
+                  <img
+                    src="assets/images/SCM-150.jpeg"
+                    alt="Portrait of Jamila Francesca Catubay"
+                    class="portrait-frame__img"
+                    width="600"
+                    height="800"
+                  />
+                  <span class="gate__portrait-vignette" aria-hidden="true"></span>
+                </div>
+                <span class="portrait-frame__glow" aria-hidden="true"></span>
+              </div>
+
+              <!-- Warm golden light beam spilling through the seam as the gate opens -->
+              <span class="gate__seam-light" aria-hidden="true"></span>
+
+              <!-- 3D Hinged Double Golden Gate Doors -->
+              <div class="gate__doors" aria-hidden="true">
+                <div class="gate__door gate__door--left">
+                  <svg class="gate__door-svg" viewBox="0 0 180 480" preserveAspectRatio="none">
+                    <use href="#gate-door-half" />
+                  </svg>
+                </div>
+                <div class="gate__door gate__door--right">
+                  <svg class="gate__door-svg gate__door-svg--mirror" viewBox="0 0 180 480" preserveAspectRatio="none">
+                    <use href="#gate-door-half" />
+                  </svg>
+                </div>
+              </div>
+
+              <!-- Central Royal Seal Latch -->
+              <button
+                id="gate-seal"
+                class="gate__seal"
+                type="button"
+                aria-label="Open the golden gate invitation"
+              >
+                <span>JF</span>
+              </button>
+
+              <!-- Royal Invitation Card Plaque revealed after the gates swing open -->
+              <div class="gate__invite">
+                <p class="gate__invite-eyebrow">Jamila turns eighteen</p>
+                <p class="gate__invite-script">You are cordially invited.</p>
+                <p class="gate__invite-date">Sunday · January 24, 2027</p>
+                <button
+                  id="enter-btn"
+                  class="btn-gold gate__btn"
+                  type="button"
+                  tabindex="-1"
+                >
+                  Enter the Celebration
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <p id="gate-hint" class="gate-hint" aria-live="polite">
+            <i data-lucide="sparkles" class="h-4 w-4"></i> Tap the golden seal
+            to open the gate
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Everything below stays sealed until the guest opens the envelope -->
+    <div id="site-content" class="site-content is-sealed">
+      <main>
+        <!-- ===================== 2. WELCOME ===================== -->
+        <section id="welcome" class="section welcome">
+          <div
+            class="mx-auto grid max-w-6xl items-center gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16"
+          >
+            <div class="welcome-visual reveal">
+              <!-- Gradient background photo covering the entire number 18 side -->
+              <div class="welcome-visual__bg" aria-hidden="true">
+                <!-- REPLACE: swap assets/images/welcome-bg.svg with your own background photo (e.g. assets/images/welcome-photo.jpg) -->
+                <img
+                  src="assets/images/SCM-130.jpeg"
+                  alt=""
+                  class="welcome-visual__img"
+                  width="900"
+                  height="1100"
+                  loading="lazy"
+                />
+                <span class="welcome-visual__gradient"></span>
+              </div>
+              <div class="welcome-visual__num">
+                <span class="big-18" aria-hidden="true">18</span>
+                <span class="big-18 big-18--shadow" aria-hidden="true">18</span>
+                <svg
+                  class="welcome__flourish welcome__flourish--top"
+                  aria-hidden="true"
+                >
+                  <use href="#orn-flourish" />
+                </svg>
+                <svg
+                  class="welcome__flourish welcome__flourish--bottom"
+                  aria-hidden="true"
+                >
+                  <use href="#orn-flourish" />
+                </svg>
+              </div>
+            </div>
+            <div class="text-center lg:text-left">
+              <p class="eyebrow reveal">
+                The Crowned Chapter: An eighteenth Celebration
+              </p>
+              <h2 class="section-title reveal mt-4" style="--d: 120ms">
+                An Evening Awaits
+                <span class="gold-text italic"
+                  >Your Presence would make it complete</span
+                >
+              </h2>
+              <div
+                class="divider reveal mx-auto my-6 lg:mx-0"
+                style="--d: 200ms"
+              >
+                <span>✦</span>
+              </div>
+              <p class="reveal text-base leading-relaxed text-cream/85 sm:text-lg"style="--d: 280ms">
+                Every grand chapter is adorned with the people, moments, and
+                memories that make its story worthy of being told. As I approach
+                my eighteenth year, I find myself reflecting upon the blessings
+                that have graced my journey, the lessons that have shaped my
+                becoming, and the cherished souls who have made each passing
+                chapter meaningful.
+              </p>
+              <p class="reveal mt-4 text-base leading-relaxed text-cream/85 sm:text-lg" style="--d: 280ms">
+                It would be my greatest pleasure to gather those who have held a special place in my
+                story beneath one roof, as I prepare to step into a new season of life.
+                May the evening be surrounded with laughter, gracious company, conversations, and
+                memories that shall linger long after the palace lights have dimmed.
+              </p>
+              <p class="reveal text-base leading-relaxed text-cream/85 sm:text-lg" style="--d: 280ms">
+                With great anticipation, I await the honor of your presence as I welcome the beginning
+                of my eighteenth chapter.
+              </p>
+              <p class="reveal text-base leading-relaxed text-cream/85 sm:text-lg" style="--d: 280ms">
+                With royal regards, <strong class="font-medium text-champagne"
+                  >Jamila Francesca Catubay.</strong>
+              </p>
+              <div
+                class="reveal mt-8 flex flex-wrap justify-center gap-3 lg:justify-start"
+                style="--d: 360ms"
+              >
+                <a href="#rsvp" class="btn-gold"
+                  ><i data-lucide="send" class="h-4 w-4"></i> Kindly RSVP</a
+                >
+                <a href="#details" class="btn-ghost">View Event Details</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================== 3. COUNTDOWN & CALENDAR ===================== -->
+        <section id="countdown" class="section section--velvet">
+          <div class="mx-auto max-w-6xl">
+            <header class="section-head">
+              <p class="eyebrow reveal">THE HOURGLASS</p>
+              <h2 class="section-title reveal" style="--d: 100ms">
+                Until the Evening Folds
+              </h2>
+              <div class="divider reveal mx-auto" style="--d: 180ms">
+                <span>✦</span>
+              </div>
+            </header>
+
+            <!-- Elegant countdown: four gold dials inside one framed panel -->
+            <div class="countdown-panel reveal">
+              <svg class="cp-corner cp-corner--tl" aria-hidden="true">
+                <use href="#orn-corner" />
+              </svg>
+              <svg class="cp-corner cp-corner--tr" aria-hidden="true">
+                <use href="#orn-corner" />
+              </svg>
+              <svg class="cp-corner cp-corner--bl" aria-hidden="true">
+                <use href="#orn-corner" />
+              </svg>
+              <svg class="cp-corner cp-corner--br" aria-hidden="true">
+                <use href="#orn-corner" />
+              </svg>
+              <p class="countdown-panel__script">The royal evening begins in</p>
+              <div
+                id="countdown-grid"
+                class="dials"
+                role="timer"
+                aria-live="off"
+              >
+                <div class="dial" data-unit="days" data-max="365">
+                  <div class="dial__ring">
+                    <svg viewBox="0 0 120 120" aria-hidden="true">
+                      <circle class="dial__track" cx="60" cy="60" r="54" />
+                      <circle class="dial__arc" cx="60" cy="60" r="54" />
+                    </svg>
+                    <span class="dial__num">000</span>
+                  </div>
+                  <span class="dial__label">Days</span>
+                </div>
+                <span class="dials__sep" aria-hidden="true">✦</span>
+                <div class="dial" data-unit="hours" data-max="24">
+                  <div class="dial__ring">
+                    <svg viewBox="0 0 120 120" aria-hidden="true">
+                      <circle class="dial__track" cx="60" cy="60" r="54" />
+                      <circle class="dial__arc" cx="60" cy="60" r="54" />
+                    </svg>
+                    <span class="dial__num">00</span>
+                  </div>
+                  <span class="dial__label">Hours</span>
+                </div>
+                <span class="dials__sep" aria-hidden="true">✦</span>
+                <div class="dial" data-unit="minutes" data-max="60">
+                  <div class="dial__ring">
+                    <svg viewBox="0 0 120 120" aria-hidden="true">
+                      <circle class="dial__track" cx="60" cy="60" r="54" />
+                      <circle class="dial__arc" cx="60" cy="60" r="54" />
+                    </svg>
+                    <span class="dial__num">00</span>
+                  </div>
+                  <span class="dial__label">Minutes</span>
+                </div>
+                <span class="dials__sep" aria-hidden="true">✦</span>
+                <div class="dial" data-unit="seconds" data-max="60">
+                  <div class="dial__ring">
+                    <svg viewBox="0 0 120 120" aria-hidden="true">
+                      <circle class="dial__track" cx="60" cy="60" r="54" />
+                      <circle class="dial__arc" cx="60" cy="60" r="54" />
+                    </svg>
+                    <span class="dial__num">00</span>
+                  </div>
+                  <span class="dial__label">Seconds</span>
+                </div>
+              </div>
+              <p id="countdown-message" class="countdown-message" hidden></p>
+            </div>
+            <p class="mt-5 text-center text-xs tracking-wider text-cream/55">
+              Counting down to
+              <span data-config="event.dateLabel"
+                >Sunday, January 24, 2027</span
+              >
+              · <span data-config="event.timeLabel">4:00 - 8:00 PM</span> · Philippine
+              Standard Time (UTC+8)
+            </p>
+
+            <div class="mt-14 grid items-stretch gap-8 lg:grid-cols-2">
+              <!-- Calendar -->
+              <div class="royal-card reveal p-6 sm:p-8">
+                <div class="mb-5 flex items-center justify-between">
+                  <h3
+                    id="calendar-title"
+                    class="font-royal text-lg tracking-[0.2em] text-champagne"
+                  >
+                    January 2027
+                  </h3>
+                  <svg class="h-5 w-8" aria-hidden="true">
+                    <use href="#orn-crown" />
+                  </svg>
+                </div>
+                <div
+                  id="calendar"
+                  class="calendar"
+                  role="grid"
+                  aria-labelledby="calendar-title"
+                ></div>
+              </div>
+
+              <!-- Save the date -->
+              <div
+                class="royal-card reveal flex flex-col justify-center p-6 text-center sm:p-10"
+                style="--d: 120ms"
+              >
+                <p class="eyebrow">Save the Date</p>
+                <p class="mt-3 font-script text-5xl text-champagne sm:text-6xl">
+                  January 24
+                </p>
+                <p class="mt-1 font-royal text-xl tracking-[0.35em] text-ivory">
+                  2027
+                </p>
+                <div class="divider mx-auto my-6"><span>✦</span></div>
+                <p class="text-cream/80">
+                  <span data-config="event.dateLabel"
+                    >Sunday, January 24, 2027</span
+                  ><br /><span data-config="event.timeLabel">6:00 PM</span>
+                  onwards
+                </p>
+                <div class="mt-8 flex flex-wrap justify-center gap-3">
+                  <button id="add-to-calendar" class="btn-gold" type="button">
+                    <i data-lucide="calendar-plus" class="h-4 w-4"></i> Add to
+                    Calendar
+                  </button>
+                  <a
+                    id="google-calendar-link"
+                    class="btn-ghost"
+                    href="#"
+                    target="_blank"
+                    rel="noopener"
+                    ><i data-lucide="calendar" class="h-4 w-4"></i> Google
+                    Calendar</a
+                  >
+                </div>
+                <p class="mt-4 text-xs text-cream/50">
+                  "Add to Calendar" downloads an .ics file that works with
+                  Apple, Outlook, and Google Calendar.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================== 4. VENUE & DIRECTIONS ===================== -->
+        <section id="venue" class="section">
+          <div
+            class="mx-auto grid max-w-6xl items-center gap-10 lg:grid-cols-2 lg:gap-16"
+          >
+            <div class="text-center lg:text-left">
+              <p class="eyebrow reveal">THE PALACE OF GATHERING</p>
+              <!-- Venue name / address / description are filled in from CONFIG.venue in script.js -->
+              <h2
+                class="section-title reveal mt-3"
+                style="--d: 100ms"
+                data-config="venue.name"
+              >
+                MAX’S SCOUT TUAZON — MAXIMO FUNCTION ROOM
+
+              </h2>
+              <div
+                class="divider reveal mx-auto my-6 lg:mx-0"
+                style="--d: 160ms"
+              >
+                <span>✦</span>
+              </div>
+              <p class="reveal text-cream/90" style="--d: 220ms">
+                <i
+                  data-lucide="map-pin"
+                  class="mr-1 inline h-5 w-5 align-[-4px] text-champagne"
+                ></i>
+                <span data-config="venue.address"
+                  >21 Scout Tuazon Street, Diliman, Quezon City, 1103 Metro Manila</span
+                >
+              </p>
+              <p
+                class="reveal mt-5 leading-relaxed text-cream/75"
+                style="--d: 280ms"
+                data-config="venue.description"
+              >
+                Within the distinguished halls of Maximo Room, an evening of elegance and celebration
+                shall unfold in honor of the celebrant’s eighteenth chapter. May your journey to the palace be pleasant, and may your arrival mark the beginning
+                of an evening filled with gracious company, treasured moments, and timeless
+                memories.
+
+              </p>
+              <div
+                class="reveal mt-8 flex flex-wrap justify-center gap-3 lg:justify-start"
+                style="--d: 340ms"
+              >
+                <button id="directions-btn" class="btn-gold" type="button">
+                  <i data-lucide="navigation" class="h-4 w-4"></i> Get
+                  Directions
+                </button>
+                <button id="copy-address-btn" class="btn-ghost" type="button">
+                  <i data-lucide="copy" class="h-4 w-4"></i> Copy Address
+                </button>
+              </div>
+            </div>
+            <button
+              type="button"
+              id="map-frame"
+              class="map-frame reveal tilt"
+              style="--d: 150ms"
+              aria-label="Open the venue in Google Maps"
+            >
+              <!-- REPLACE: assets/images/map.svg with a screenshot of your venue map (or set CONFIG.venue.mapImage) -->
+              <img
+                id="venue-map-img"
+                src="assets/images/maps_img.jpg"
+                alt="Map showing the location of the venue"
+                width="900"
+                height="650"
+                loading="lazy"
+              />
+              <span class="map-frame__badge"
+                ><i data-lucide="map" class="h-4 w-4"></i> Open in Google
+                Maps</span
+              >
+            </button>
+          </div>
+        </section>
+
+        <!-- ===================== 5. EVENT DETAILS ===================== -->
+        <section id="details" class="section section--velvet">
+          <div class="mx-auto max-w-6xl">
+            <header class="section-head">
+              <p class="eyebrow reveal">The Particulars</p>
+              <h2 class="section-title reveal" style="--d: 100ms">
+                Event Details
+              </h2>
+              <div class="divider reveal mx-auto" style="--d: 180ms">
+                <span>✦</span>
+              </div>
+            </header>
+            <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-7">
+              <article
+                class="detail-card royal-card reveal tilt"
+                style="--d: 0ms"
+              >
+                <span class="icon-badge"><i data-lucide="crown"></i></span>
+                <h3 class="detail-card__label">Celebrant</h3>
+                <p class="detail-card__value">Jamila Francesca Catubay</p>
+              </article>
+              <article
+                class="detail-card royal-card reveal tilt"
+                style="--d: 80ms"
+              >
+                <span class="icon-badge"><i data-lucide="cake"></i></span>
+                <h3 class="detail-card__label">Occasion</h3>
+                <p class="detail-card__value">18th Birthday Celebration</p>
+              </article>
+              <article
+                class="detail-card royal-card reveal tilt"
+                style="--d: 160ms"
+              >
+                <span class="icon-badge"
+                  ><i data-lucide="calendar-heart"></i
+                ></span>
+                <h3 class="detail-card__label">The Appointed Day</h3>
+                <p class="detail-card__value" data-config="event.dateLabel">
+                  Sunday, January 24, 2027
+                </p>
+              </article>
+              <article
+                class="detail-card royal-card reveal tilt"
+                style="--d: 0ms"
+              >
+                <span class="icon-badge"><i data-lucide="clock"></i></span>
+                <h3 class="detail-card__label">The hour of Gathering</h3>
+                <p class="detail-card__value" data-config="event.timeLabel">
+                  4:00 - 8:00PM
+                </p>
+              </article>
+              <article
+                class="detail-card royal-card reveal tilt"
+                style="--d: 80ms"
+              >
+                <span class="icon-badge"><i data-lucide="map-pin"></i></span>
+                <h3 class="detail-card__label">Venue</h3>
+                <p class="detail-card__value" data-config="venue.name">
+                  [Venue Name]
+                </p>
+              </article>
+              <article
+                class="detail-card royal-card reveal tilt"
+                style="--d: 160ms"
+              >
+                <span class="icon-badge"><i data-lucide="palette"></i></span>
+                <h3 class="detail-card__label">Theme</h3>
+                <p class="detail-card__value">Let deep tone, graceful neutrals, and refined accents bring the evening’s palette to life.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================== 6. PROGRAM FLOW ===================== -->
+        <section id="program" class="section">
+          <div class="mx-auto max-w-5xl">
+            <header class="section-head">
+              <p class="eyebrow reveal">The Evening Unfolds</p>
+              <h2 class="section-title reveal" style="--d: 100ms">
+                The Order of Occasion
+              </h2>
+              <div class="divider reveal mx-auto" style="--d: 180ms">
+                <span>✦</span>
+              </div>
+            </header>
+            <!-- Program items are generated from CONFIG.program in script.js (edit times/titles there) -->
+            <div id="timeline" class="timeline">
+              <span class="timeline__line" aria-hidden="true"></span>
+              <span
+                id="timeline-progress"
+                class="timeline__progress"
+                aria-hidden="true"
+              ></span>
+              <ol id="program-list" class="timeline__list"></ol>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================== 7. DRESS CODE ===================== -->
+        <section id="dresscode" class="section section--velvet">
+          <div class="mx-auto max-w-6xl">
+            <header class="section-head">
+              <p class="eyebrow reveal">Attire · Semi-Formal</p>
+              <h2 class="section-title reveal" style="--d: 100ms">
+                The art of <span class="gold-text italic">Appearance</span>
+              </h2>
+              <div class="divider reveal mx-auto" style="--d: 180ms">
+                <span>✦</span>
+              </div>
+            </header>
+
+            <ul
+              class="mx-auto flex max-w-4xl flex-wrap justify-center gap-5 sm:gap-8"
+              aria-label="Suggested color palette"
+            >
+              <li class="swatch reveal" style="--d: 0ms; --c: #C9A66C">
+                <span class="swatch__chip"></span
+                ><span class="swatch__name">Sandstone</span>
+              </li>
+              <li class="swatch reveal" style="--d: 60ms; --c: #A0522D">
+                <span class="swatch__chip"></span
+                ><span class="swatch__name">Sienna</span>
+              </li>
+              <li class="swatch reveal" style="--d: 120ms; --c: #C08081">
+                <span class="swatch__chip"></span
+                ><span class="swatch__name">Dusty rose</span>
+              </li>
+              <li class="swatch reveal" style="--d: 180ms; --c: #9DB089">
+                <span class="swatch__chip"></span
+                ><span class="swatch__name">Sage</span>
+              </li>
+              <li class="swatch reveal" style="--d: 240ms; --c: #8F5B3C">
+                <span class="swatch__chip"></span
+                ><span class="swatch__name">Dirt</span>
+              </li>
+              <li class="swatch reveal" style="--d: 300ms; --c: #3E5C76">
+                <span class="swatch__chip"></span
+                ><span class="swatch__name">Twilight Blue</span>
+              </li>
+            </ul>
+
+            <p
+              class="reveal mx-auto mt-12 max-w-3xl text-center leading-relaxed text-cream/85 sm:text-lg"
+            >
+            For this special evening, guests are kindly requested to observe the semi-formal dress
+            code and take inspiration from the designated palette.
+            </p>
+            <p class="reveal mx-auto mt-3 max-w-3xl text-center leading-relaxed text-cream/85 sm:text-lg">
+            Let deep tone, graceful neutrals, and refined accents bring the evening’s palette to life.
+            Please refer to the attached color palette for the suggested shades. Your cooperation in
+            observing the dress code is sincerely appreciated.
+            </p>
+
+            <div class="mx-auto mt-12 grid max-w-4xl gap-6 md:grid-cols-2">
+              <article
+                class="royal-card reveal tilt p-7 text-center"
+                style="--d: 0ms"
+              >
+                <span class="icon-badge mx-auto"
+                  ><i data-lucide="sparkles"></i
+                ></span>
+                <h3
+                  class="mt-4 font-royal text-lg tracking-[0.25em] text-champagne"
+                >
+                  Ladies
+                </h3>
+                <p class="mt-3 text-cream/80">
+                  Semi-formal dresses, elegant gowns, or sophisticated outfits.
+                </p>
+              </article>
+              <article
+                class="royal-card reveal tilt p-7 text-center"
+                style="--d: 100ms"
+              >
+                <span class="icon-badge mx-auto"
+                  ><i data-lucide="shirt"></i
+                ></span>
+                <h3
+                  class="mt-4 font-royal text-lg tracking-[0.25em] text-champagne"
+                >
+                  Gentlemen
+                </h3>
+                <p class="mt-3 text-cream/80">
+                  Dress shirts, slacks, blazers, or semi-formal suits.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================== 8. THE 18 TRADITIONS (four separate sections) ===================== -->
+        <div id="traditions">
+          <section class="section traditions-intro">
+            <div class="mx-auto max-w-3xl text-center">
+              <p class="eyebrow reveal">Cherished Customs</p>
+              <h2 class="section-title reveal mt-3" style="--d: 100ms">
+                The Eighteen Royal Traditions
+              </h2>
+              <div class="divider reveal mx-auto my-6" style="--d: 180ms">
+                <span>✦</span>
+              </div>
+              <p class="reveal text-cream/75" style="--d: 240ms">
+                Four time-honored customs, each carried by eighteen special
+                people in Jamila's life.
+              </p>
+              <nav
+                class="reveal mt-8 flex flex-wrap justify-center gap-3"
+                style="--d: 300ms"
+                aria-label="Jump to a tradition"
+              >
+                <a class="trad-pill" href="#roses"
+                  ><i data-lucide="rose"></i> 18 Roses</a
+                >
+                <a class="trad-pill" href="#blue-bills"
+                  ><i data-lucide="banknote"></i> 18 Blue Bills</a
+                >
+                <a class="trad-pill" href="#candles"
+                  ><i data-lucide="flame"></i> 18 Candles</a
+                >
+                <a class="trad-pill" href="#gifts-18"
+                  ><i data-lucide="gift"></i> 18 Gifts</a
+                >
+              </nav>
+            </div>
+          </section>
+
+                    <!-- ---------- 18 Roses ---------- -->
+          <section id="roses" class="section tradition section--velvet">
+            <div class="mx-auto max-w-6xl">
+              <div class="tradition__intro">
+                <div class="tradition__media reveal">
+                  <svg class="tc-corner tc-corner--tl" aria-hidden="true">
+                    <use href="#orn-corner" />
+                  </svg>
+                  <svg class="tc-corner tc-corner--br" aria-hidden="true">
+                    <use href="#orn-corner" />
+                  </svg>
+                  <!-- REPLACE: assets/images/tradition-roses.svg -->
+                  <img
+                    src="assets/images/SCM-103.jpeg"
+                    alt="18 Roses tradition photo"
+                    loading="lazy"
+                    width="800"
+                    height="600"
+                  />
+                </div>
+                <div class="tradition__text">
+                  <span class="icon-badge icon-badge--lg reveal mx-auto lg:mx-0"
+                    ><i data-lucide="rose"></i
+                  ></span>
+                  <p class="eyebrow reveal mt-5" style="--d: 60ms">
+                    A Dance of Grace
+                  </p>
+                  <h2 class="section-title reveal mt-2" style="--d: 120ms">
+                    18 Roses of the Realm
+                  </h2>
+                  <div
+                    class="divider reveal mx-auto my-5 lg:mx-0"
+                    style="--d: 180ms"
+                  >
+                    <span>✦</span>
+                  </div>
+                  <p
+                    class="reveal leading-relaxed text-cream/80"
+                    style="--d: 240ms"
+                  >
+                   Eighteen gentlemen shall grace the evening with a special dance alongside the
+                   celebrant, each rose representing affection, admiration, and the treasured bonds that
+                   have accompanied her throughout her journey.
+                  </p>
+                </div>
+              </div>
+              <!-- The 18 name boxes are generated from CONFIG.traditions.roses.names in script.js -->
+              <ol
+                class="name-grid"
+                data-tradition="roses"
+                aria-label="18 Roses — honored guests"
+              ></ol>
+            </div>
+          </section>
+          
+                    <!-- ---------- 18 Gifts ---------- -->
+          <section id="gifts-18" class="section tradition">
+            <div class="mx-auto max-w-6xl">
+              <div class="tradition__intro">
+                <div class="tradition__media reveal lg:order-2">
+                  <svg class="tc-corner tc-corner--tl" aria-hidden="true">
+                    <use href="#orn-corner" />
+                  </svg>
+                  <svg class="tc-corner tc-corner--br" aria-hidden="true">
+                    <use href="#orn-corner" />
+                  </svg>
+                  <!-- REPLACE: assets/images/tradition-gifts.svg -->
+                  <img
+                    src="assets/images/SCM-178.jpeg"
+                    alt="18 Gifts tradition photo"
+                    loading="lazy"
+                    width="800"
+                    height="600"
+                  />
+                </div>
+                <div class="tradition__text">
+                  <span class="icon-badge icon-badge--lg reveal mx-auto lg:mx-0"
+                    ><i data-lucide="gift"></i
+                  ></span>
+                  <p class="eyebrow reveal mt-5" style="--d: 60ms">
+                    Treasures of Love
+                  </p>
+                  <h2 class="section-title reveal mt-2" style="--d: 120ms">
+                    18 Royal Treasures
+                  </h2>
+                  <div
+                    class="divider reveal mx-auto my-5 lg:mx-0"
+                    style="--d: 180ms"
+                  >
+                    <span>✦</span>
+                  </div>
+                  <p
+                    class="reveal leading-relaxed text-cream/80"
+                    style="--d: 240ms"
+                  >
+                   Eighteen distinguished guests shall each present a meaningful gift to the celebrant,
+                   carrying with it a thought, a memory, or a sentiment worth cherishing. Each participant
+                   is invited to briefly share the significance of their chosen offering and the story behind
+                   it.
+
+                  </p>
+                </div>
+              </div>
+              <!-- The 18 name boxes are generated from CONFIG.traditions.gifts.names in script.js -->
+              <ol
+                class="name-grid"
+                data-tradition="gifts"
+                aria-label="18 Gifts — honored guests"
+              ></ol>
+            </div>
+          </section>
+        </div>
+             
+                    <!-- ---------- 18 Candles ---------- -->
+          <section id="candles" class="section tradition section--velvet">
+            <div class="mx-auto max-w-6xl">
+              <div class="tradition__intro">
+                <div class="tradition__media reveal">
+                  <svg class="tc-corner tc-corner--tl" aria-hidden="true">
+                    <use href="#orn-corner" />
+                  </svg>
+                  <svg class="tc-corner tc-corner--br" aria-hidden="true">
+                    <use href="#orn-corner" />
+                  </svg>
+                  <!-- REPLACE: assets/images/tradition-candles.svg -->
+                  <img
+                    src="assets/images/SCM-233.jpeg"
+                    alt="18 Candles tradition photo"
+                    loading="lazy"
+                    width="800"
+                    height="600"
+                  />
+                </div>
+                <div class="tradition__text">
+                  <span class="icon-badge icon-badge--lg reveal mx-auto lg:mx-0"
+                    ><i data-lucide="flame"></i
+                  ></span>
+                  <p class="eyebrow reveal mt-5" style="--d: 60ms">
+                    Lights of Wisdom
+                  </p>
+                  <h2 class="section-title reveal mt-2" style="--d: 120ms">
+                    18 Flames of Wisdom
+                  </h2>
+                  <div
+                    class="divider reveal mx-auto my-5 lg:mx-0"
+                    style="--d: 180ms"
+                  >
+                    <span>✦</span>
+                  </div>
+                  <p
+                    class="reveal leading-relaxed text-cream/80"
+                    style="--d: 240ms"
+                  >
+                    Eighteen chosen individuals shall each share a passage from the Holy Bible, followed by
+                    a heartfelt message, prayer, or words of wisdom for the celebrant as she enters a new
+                    chapter of life. Kindly prepare a brief message beforehand to allow the ceremony to
+                    proceed gracefully. Note cards and envelopes shall also be available for those who wish
+                    to leave a more personal message in writing.
+                  </p>
+                </div>
+              </div>
+              <!-- The 18 name boxes are generated from CONFIG.traditions.candles.names in script.js -->
+              <ol
+                class="name-grid"
+                data-tradition="candles"
+                aria-label="18 Candles — honored guests"
+              ></ol>
+            </div>
+          </section>
+        
+          <!-- ---------- 18 Blue Bills ---------- -->
+          <section id="blue-bills" class="section tradition">
+            <div class="mx-auto max-w-6xl">
+              <div class="tradition__intro">
+                <div class="tradition__media reveal lg:order-2">
+                  <svg class="tc-corner tc-corner--tl" aria-hidden="true">
+                    <use href="#orn-corner" />
+                  </svg>
+                  <svg class="tc-corner tc-corner--br" aria-hidden="true">
+                    <use href="#orn-corner" />
+                  </svg>
+                  <!-- REPLACE: assets/images/tradition-bills.svg -->
+                  <img
+                    src="assets/images/SCM-4.jpeg"
+                    alt="18 Blue Bills tradition photo"
+                    loading="lazy"
+                    width="800"
+                    height="600"
+                  />
+                </div>
+                <div class="tradition__text">
+                  <span class="icon-badge icon-badge--lg reveal mx-auto lg:mx-0"
+                    ><i data-lucide="banknote"></i
+                  ></span>
+                  <p class="eyebrow reveal mt-5" style="--d: 60ms">
+                    Blessings of Abundance
+                  </p>
+                  <h2 class="section-title reveal mt-2" style="--d: 120ms">
+                    18 Royal Offerings
+                  </h2>
+                  <div
+                    class="divider reveal mx-auto my-5 lg:mx-0"
+                    style="--d: 180ms"
+                  >
+                    <span>✦</span>
+                  </div>
+                  <p
+                    class="reveal leading-relaxed text-cream/80"
+                    style="--d: 240ms"
+                  >
+                    Eighteen honored guests shall extend their greetings and blessings to the celebrant,
+                    accompanied by a monetary offering as a gesture of generosity and goodwill. An
+                    envelope shall be provided for each contribution.
+                  </p>
+                </div>
+              </div>
+              <!-- The 18 name boxes are generated from CONFIG.traditions.bills.names in script.js -->
+              <ol
+                class="name-grid"
+                data-tradition="bills"
+                aria-label="18 Blue Bills — honored guests"
+              ></ol>
+            </div>
+          </section>
+
+
+        <!-- ===================== 9. GALLERY ===================== -->
+        <section id="gallery" class="section section--velvet">
+          <div class="mx-auto max-w-6xl">
+            <header class="section-head">
+              <p class="eyebrow reveal">Moments Held in Frames</p>
+              <h2 class="section-title reveal" style="--d: 100ms">
+                A Collections of Photographs from the <span class="gold-text italic">Celebrant</span>
+              </h2>
+              <div class="divider reveal mx-auto" style="--d: 180ms">
+                <span>✦</span>
+              </div>
+            </header>
+            <!--
+          REPLACE: swap assets/images/gallery-1.svg … gallery-8.svg with your photos.
+          Size classes: g-big (2×2), g-tall (1×2), g-wide (2×1). "is-gold" = gold frame instead of polaroid.
+          data-caption is the text shown in the lightbox.
+        -->
+            <div class="gallery">
+              <button
+                type="button"
+                class="gallery-item g-big reveal"
+                style="--d: 0ms; --r: -1.5deg"
+                data-caption="Where it all began"
+              >
+                <img
+                  src="assets/images/SCM-136.jpeg"
+                  alt="Gallery photo 1"
+                  loading="lazy"
+                  width="800"
+                  height="800"
+                /><span class="gallery-item__cap">Hello, Eighteen!</span>
+              </button>
+              <button
+                type="button"
+                class="gallery-item g-tall is-gold reveal"
+                style="--d: 60ms; --r: 1.5deg"
+                data-caption="Little princess days"
+              >
+                <img
+                  src="assets/images/SCM-228.jpeg"
+                  alt="Gallery photo 2"
+                  loading="lazy"
+                  width="600"
+                  height="900"
+                /><span class="gallery-item__cap">Bright at red</span>
+              </button>
+              <button
+                type="button"
+                class="gallery-item reveal"
+                style="--d: 120ms; --r: 2deg"
+                data-caption="Sweet sixteen"
+              >
+                <img
+                  src="assets/images/SCM-66.jpeg"
+                  alt="Gallery photo 3"
+                  loading="lazy"
+                  width="800"
+                  height="600"
+                /><span class="gallery-item__cap">Bright and light</span>
+              </button>
+              <button
+                type="button"
+                class="gallery-item reveal"
+                style="--d: 180ms; --r: -2deg"
+                data-caption="Family, always"
+              >
+                <img
+                  src="assets/images/SCM-185.jpeg"
+                  alt="Gallery photo 4"
+                  loading="lazy"
+                  width="800"
+                  height="600"
+                /><span class="gallery-item__cap"></span>
+              </button>
+              <button
+                type="button"
+                class="gallery-item g-wide is-gold reveal"
+                style="--d: 0ms; --r: 1deg"
+                data-caption="Friends who feel like home"
+              >
+                <img
+                  src="assets/images/SCM-213.jpeg"
+                  alt="Gallery photo 5"
+                  loading="lazy"
+                  width="900"
+                  height="500"
+                /><span class="gallery-item__cap"
+                  ></span
+                >
+              </button>
+              <button
+                type="button"
+                class="gallery-item g-tall reveal"
+                style="--d: 60ms; --r: -1deg"
+                data-caption="Dreaming big"
+              >
+                <img
+                  src="assets/images/SCM-59.jpeg"
+                  alt="Gallery photo 6"
+                  loading="lazy"
+                  width="600"
+                  height="900"
+                /><span class="gallery-item__cap"></span>
+              </button>
+              <button
+                type="button"
+                class="gallery-item g-tall reveal"
+                style="--d: 120ms; --r: 2deg"
+                data-caption="Grace in every step"
+              >
+                <img
+                  src="assets/images/SCM-44.jpeg"
+                  alt="Gallery photo 7"
+                  loading="lazy"
+                  width="600"
+                  height="900"
+                /><span class="gallery-item__cap"></span>
+              </button>
+              <button
+                type="button"
+                class="gallery-item g-wide reveal"
+                style="--d: 180ms; --r: -1deg"
+                data-caption="Hello, eighteen"
+              >
+                <img
+                  src="assets/images/SCM-77.jpeg"
+                  alt="Gallery photo 8"
+                  loading="lazy"
+                  width="900"
+                  height="500"
+                /><span class="gallery-item__cap"></span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================== 10. FAQ ===================== -->
+        <section id="faq" class="section">
+          <div class="mx-auto max-w-3xl">
+            <header class="section-head">
+              <p class="eyebrow reveal">THE PALACE INQUIRIES</p>
+              <h2 class="section-title reveal" style="--d: 100ms">
+                Matters of etiquette and details for our esteemed guests.
+              </h2>
+              <div class="divider reveal mx-auto" style="--d: 180ms">
+                <span>✦</span>
+              </div>
+            </header>
+            <div class="space-y-4" id="faq-list">
+              <div class="faq-item reveal">
+                <h3>
+                  <button
+                    class="faq-q"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="faq-a1"
+                    id="faq-q1"
+                  >
+                    <span>May I bring a guest of my own?</span
+                    ><i data-lucide="chevron-down" class="faq-arrow"></i>
+                  </button>
+                </h3>
+                <div
+                  class="faq-a"
+                  id="faq-a1"
+                  role="region"
+                  aria-labelledby="faq-q1"
+                >
+                  <div>
+                    <p>
+                      Kindly seek the celebrant’s approval beforehand, as the guest list has been thoughtfully
+                      arranged to preserve the intimacy of this special gathering.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="faq-item reveal" style="--d: 60ms">
+                <h3>
+                  <button
+                    class="faq-q"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="faq-a2"
+                    id="faq-q2"
+                  >
+                    <span>Shall a feast be served?</span
+                    ><i data-lucide="chevron-down" class="faq-arrow"></i>
+                  </button>
+                </h3>
+                <div
+                  class="faq-a"
+                  id="faq-a2"
+                  role="region"
+                  aria-labelledby="faq-q2"
+                >
+                  <div>
+                    <p>
+                      Indeed! A dinner reception awaits during the designated banquet portion of the
+                      evening.
+                  </div>
+                </div>
+              </div>
+              <div class="faq-item reveal" style="--d: 120ms">
+                <h3>
+                  <button
+                    class="faq-q"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="faq-a3"
+                    id="faq-q3"
+                  >
+                    <span>What shall I bring for the 18 Royal Treasures?</span
+                    ><i data-lucide="chevron-down" class="faq-arrow"></i>
+                  </button>
+                </h3>
+                <div
+                  class="faq-a"
+                  id="faq-a3"
+                  role="region"
+                  aria-labelledby="faq-q3"
+                >
+                  <div>
+                    <p>
+                      Each participant is invited to bring a meaningful gift for the celebrant, accompanied by
+                      a brief account of the thought or sentiment behind the chosen treasure.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="faq-item reveal" style="--d: 180ms">
+                <h3>
+                  <button
+                    class="faq-q"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="faq-a4"
+                    id="faq-q4"
+                  >
+                    <span>What is expected of the 18 Blue Bills?</span
+                    ><i data-lucide="chevron-down" class="faq-arrow"></i>
+                  </button>
+                </h3>
+                <div
+                  class="faq-a"
+                  id="faq-a4"
+                  role="region"
+                  aria-labelledby="faq-q4"
+                >
+                  <div>
+                    <p>
+                      Participants are invited to prepare a brief greeting or blessing for the celebrant,
+                      together with a monetary offering as a gesture of goodwill. An envelope shall be
+                      provided for the contribution.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="faq-item reveal" style="--d: 240ms">
+                <h3>
+                  <button
+                    class="faq-q"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="faq-a5"
+                    id="faq-q5"
+                  >
+                    <span>What shall I prepare for the 18 Candles?</span
+                    ><i data-lucide="chevron-down" class="faq-arrow"></i>
+                  </button>
+                </h3>
+                <div
+                  class="faq-a"
+                  id="faq-a5"
+                  role="region"
+                  aria-labelledby="faq-q5"
+                >
+                  <div>
+                    <p>
+                     Each participant is requested to prepare one Bible verse, followed by a brief message
+                     or words of advice for the celebrant. You may compose your message beforehand.
+                     Note cards and envelopes shall also be available for those wishing to leave a longer
+                     written message.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="faq-item reveal" style="--d: 300ms">
+                <h3>
+                  <button
+                    class="faq-q"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="faq-a6"
+                    id="faq-q6"
+                  >
+                    <span>May I prepare my words ahead of the ceremony?</span
+                    ><i data-lucide="chevron-down" class="faq-arrow"></i>
+                  </button>
+                </h3>
+                <div
+                  class="faq-a"
+                  id="faq-a6"
+                  role="region"
+                  aria-labelledby="faq-q6"
+                >
+                  <div>
+                    <p>
+                     Most certainly! Preparing your message in advance is highly encouraged, particularly
+                     for the 18 Candles, to allow the proceedings to flow gracefully.
+
+                    </p>
+                  </div>
+                </div>
+              </div>
+                  <div class="faq-item reveal" style="--d: 360ms">
+                    <h3>
+                      <button
+                        class="faq-q"
+                        type="button"
+                        aria-expanded="false"
+                        aria-controls="faq-a7"
+                        id="faq-q7"
+                      >
+                        <span>Is an offering expected from each guest?</span
+                        ><i data-lucide="chevron-down" class="faq-arrow"></i>
+                      </button>
+                    </h3>
+                    <div
+                      class="faq-a"
+                      id="faq-a7"
+                      role="region"
+                      aria-labelledby="faq-q7"
+                    >
+                      <div>
+                        <p>
+                          Your presence is already a treasured gift. Nevertheless, thoughtful keepsakes or a
+                          contribution toward the celebrant’s future aspirations and endeavors would be
+                          graciously welcomed and sincerely appreciated.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                      <div class="faq-item reveal" style="--d: 420ms">
+                        <h3>
+                          <button
+                            class="faq-q"
+                            type="button"
+                            aria-expanded="false"
+                            aria-controls="faq-a8"
+                            id="faq-q8"
+                          >
+                            <span>What if my plans change after I have confirmed my attendance?</span
+                            ><i data-lucide="chevron-down" class="faq-arrow"></i>
+                          </button>
+                        </h3>
+                        <div
+                          class="faq-a"
+                          id="faq-a8"
+                          role="region"
+                          aria-labelledby="faq-q8"
+                        >
+                          <div>
+                            <p>
+                              Should unforeseen circumstances arise, kindly notify the celebrant at the earliest
+                              opportunity so the necessary arrangements may be attended to accordingly
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                         <div class="faq-item reveal" style="--d: 480ms">
+                          <h3>
+                            <button
+                              class="faq-q"
+                              type="button"
+                              aria-expanded="false"
+                              aria-controls="faq-a9"
+                              id="faq-q9"
+                            >
+                              <span>Shall parking be available for the guests?</span
+                              ><i data-lucide="chevron-down" class="faq-arrow"></i>
+                            </button>
+                          </h3>
+                          <div
+                            class="faq-a"
+                            id="faq-a9"
+                            role="region"
+                            aria-labelledby="faq-q9"
+                          >
+                            <div>
+                              <p>
+                                  Yes, parking arrangements will be available for guests at the venue.
+                              </p>
+                            </div>
+                          </div>
+                        </div>
+                          <div class="faq-item reveal" style="--d: 540ms">
+                            <h3>
+                              <button
+                                class="faq-q"
+                                type="button"
+                                aria-expanded="false"
+                                aria-controls="faq-a10"
+                                id="faq-q10"
+                              >
+                                <span>What shall I wear for the occasion?</span
+                                ><i data-lucide="chevron-down" class="faq-arrow"></i>
+                              </button>
+                            </h3>
+                            <div
+                              class="faq-a"
+                              id="faq-a10"
+                              role="region"
+                              aria-labelledby="faq-q10"
+                            >
+                              <div>
+                                <p>
+                                    Guests are requested to grace the evening in semi-formal attire. Kindly take inspiration
+                                    from the prescribed palette and its suggested hues to complement the celebration’s
+                                    theme.
+                                </p>
+                              </div>
+                            </div>
+                    </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================== 11. MESSAGE FROM THE CELEBRANT ===================== -->
+        <section id="message" class="section section--velvet">
+          <div class="mx-auto max-w-3xl">
+            <header class="section-head">
+              <p class="eyebrow reveal">An expression of gratitude to those who have graced the pages of my story</p>
+              <h2 class="section-title reveal" style="--d: 100ms">
+                A letter from <span class="gold-text italic">Jamila</span>
+              </h2>
+            </header>
+            <div class="letter-stage reveal">
+              <!-- Sealed letter: guests tap it to reveal the message -->
+              <button
+                id="letter-open"
+                type="button"
+                class="letter-gate"
+                aria-expanded="false"
+                aria-controls="celebrant-letter"
+              >
+                <span class="letter-gate__flap" aria-hidden="true"></span>
+                <span class="letter-gate__seal" aria-hidden="true">J</span>
+                <span class="letter-gate__body">
+                  <span class="eyebrow">A Personal Note</span>
+                  <span class="letter-gate__title">For You, With Love</span>
+                  <span class="letter-gate__cta"
+                    ><i data-lucide="mail-open"></i> Tap to open the
+                    letter</span
+                  >
+                </span>
+              </button>
+
+              <div id="celebrant-letter" class="letter-reveal" hidden>
+                <article class="letter">
+                  <svg
+                    class="letter__corner letter__corner--tl"
+                    aria-hidden="true"
+                  >
+                    <use href="#orn-corner" />
+                  </svg>
+                  <svg
+                    class="letter__corner letter__corner--tr"
+                    aria-hidden="true"
+                  >
+                    <use href="#orn-corner" />
+                  </svg>
+                  <svg
+                    class="letter__corner letter__corner--bl"
+                    aria-hidden="true"
+                  >
+                    <use href="#orn-corner" />
+                  </svg>
+                  <svg
+                    class="letter__corner letter__corner--br"
+                    aria-hidden="true"
+                  >
+                    <use href="#orn-corner" />
+                  </svg>
+                  <svg class="mx-auto mb-6 h-6 w-10" aria-hidden="true">
+                    <use href="#orn-crown" />
+                  </svg>
+                  <p class="letter__greeting">
+                    To my esteemed guests,
+                  </p>
+                  <p>
+                    As I stand upon the threshold of eighteen, I find myself at the entrance of a new
+                    chapter—one adorned with the wisdom of yesterday, the blessings of today, and the
+                    promise of all that tomorrow may bring.
+                  </p>
+                  <p>
+                    My heart holds profound gratitude for every soul who has crossed my path, every
+                    kindness that has found its way to me, and every cherished memory that has shaped
+                    the person I am becoming. Each has left its own mark upon the story I am privileged to
+                    call mine.
+                  </p>
+                  <p>
+                    This celebration is more than a commemoration of years; it is a gathering of the people
+                    whose presence has made my journey all the more meaningful. To have you among the
+                    distinguished guests of this occasion would be an honor beyond words and a memory I
+                    shall hold dear.
+                  </p>
+                  <p>
+                    May this evening serve as a gentle reminder that life’s greatest treasures are not
+                    always adorned in gold or kept within the finest chambers, but are found in the hearts
+                    we hold dear and the memories we carry through every chapter
+                  </p>
+                  <p>
+                    With the deepest appreciation, I thank you for being part of my story and for gracing
+                    this milestone with your presence.
+                  </p>
+                  <p class="letter__closing">With grace and heartfelt gratitude,</p>
+                  <p class="letter__signature">Jamila Francesca</p>
+                  <div class="mt-8 text-center">
+                    <button
+                      id="letter-close"
+                      type="button"
+                      class="letter__fold"
+                    >
+                      <i data-lucide="mail"></i> Fold the letter
+                    </button>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================== 12. GIFT IDEAS ===================== -->
+        <section id="gifts" class="section">
+          <div class="mx-auto max-w-5xl">
+            <header class="section-head">
+              <span class="icon-badge icon-badge--lg reveal mx-auto mb-4"
+                ><i data-lucide="gift"></i
+              ></span>
+              <p class="eyebrow reveal">Gift Ideas</p>
+              <h2 class="section-title reveal" style="--d: 100ms">
+                A Little Thought, A Lot of Love
+              </h2>
+              <div class="divider reveal mx-auto" style="--d: 180ms">
+                <span>✦</span>
+              </div>
+              <p
+                class="reveal mx-auto mt-6 max-w-2xl leading-relaxed text-cream/80"
+                style="--d: 240ms"
+              >
+                Your presence is already the greatest gift we could ask for.
+                However, should you wish to share a little something, here are
+                some thoughtful gift ideas that would make this celebration even
+                more special.
+              </p>
+            </header>
+            <!-- Edit gift ideas freely: change the icon name (lucide.dev/icons), title, and text -->
+            <div class="grid grid-cols-2 gap-4 sm:gap-6 md:grid-cols-3">
+              <article class="gift-card reveal tilt" style="--d: 0ms">
+                <i data-lucide="heart"></i>
+                <h3>Personal Keepsakes</h3>
+                <p>
+                  Handwritten letters, framed memories, or something made by
+                  you.
+                </p>
+              </article>
+              <article class="gift-card reveal tilt" style="--d: 60ms">
+                <i data-lucide="book-open"></i>
+                <h3>Books &amp; Journals</h3>
+                <p>Stories to treasure and pages for new dreams.</p>
+              </article>
+              <article class="gift-card reveal tilt" style="--d: 120ms">
+                <i data-lucide="flower-2"></i>
+                <h3>Beauty &amp; Self-Care</h3>
+                <p>Little luxuries for gentle, pampered days.</p>
+              </article>
+              <article class="gift-card reveal tilt" style="--d: 180ms">
+                <i data-lucide="gem"></i>
+                <h3>Accessories</h3>
+                <p>Timeless pieces to mark the chapter of eighteen.</p>
+              </article>
+              <article class="gift-card reveal tilt" style="--d: 240ms">
+                <i data-lucide="credit-card"></i>
+                <h3>Gift Cards</h3>
+                <p>The joy of choosing something special herself.</p>
+              </article>
+              <article class="gift-card reveal tilt" style="--d: 300ms">
+                <i data-lucide="sparkles"></i>
+                <h3>Thoughtful Surprises</h3>
+                <p>Anything that comes from the heart is perfect.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================== 13. RSVP ===================== -->
+        <section id="rsvp" class="section section--velvet">
+          <div class="mx-auto max-w-2xl">
+            <header class="section-head">
+              <p class="eyebrow reveal">RSVP</p>
+              <h2 class="section-title reveal" style="--d: 100ms">
+                Kindly Confirm Your Attendance
+              </h2>
+              <div class="divider reveal mx-auto" style="--d: 180ms">
+                <span>✦</span>
+              </div>
+              <p class="reveal mt-5 text-cream/75" style="--d: 240ms">
+                Please respond on or before
+                <strong class="text-champagne" data-config="rsvp.deadline"
+                  >[Insert RSVP Deadline]</strong
+                >.
+              </p>
+            </header>
+
+            <form id="rsvp-form" class="royal-card rsvp-form reveal" novalidate>
+              <!-- Shown automatically while CONFIG.rsvp.endpoint is empty -->
+              <div
+                id="rsvp-setup-notice"
+                class="form-status form-status--info"
+                hidden
+              >
+                <i data-lucide="info" class="h-5 w-5 shrink-0"></i>
+                <p>
+                  RSVP is not connected yet. Deploy the Google Apps Script and
+                  paste its Web App URL into
+                  <code>CONFIG.rsvp.endpoint</code> in <code>script.js</code>.
+                </p>
+              </div>
+
+              <div class="field">
+                <label for="rsvp-name" class="field__label"
+                  >Full Name <span aria-hidden="true">*</span></label
+                >
+                <input
+                  id="rsvp-name"
+                  name="fullName"
+                  type="text"
+                  autocomplete="name"
+                  required
+                  maxlength="120"
+                  placeholder="e.g. Juan Dela Cruz  "
+                  class="field__input"
+                  aria-describedby="err-name"
+                />
+                <p id="err-name" class="field__error" hidden>
+                  Please enter your full name.
+                </p>
+              </div>
+
+              <fieldset class="field">
+                <legend class="field__label">
+                  Will you be attending? <span aria-hidden="true">*</span>
+                </legend>
+                <div class="mt-2 grid gap-3 sm:grid-cols-2">
+                  <label class="choice"
+                    ><input
+                      type="radio"
+                      name="attendance"
+                      value="yes"
+                      required
+                    /><span
+                      ><i data-lucide="party-popper" class="h-4 w-4"></i> Yes,
+                      I'll be there!</span
+                    ></label
+                  >
+                  <label class="choice"
+                    ><input type="radio" name="attendance" value="no" /><span
+                      ><i data-lucide="heart" class="h-4 w-4"></i> Sorry, I
+                      can't make it.</span
+                    ></label
+                  >
+                </div>
+                <p id="err-attendance" class="field__error" hidden>
+                  Please let us know if you can attend.
+                </p>
+              </fieldset>
+
+              <!-- Honeypot (hidden from people; catches spam bots) -->
+              <div class="hp" aria-hidden="true">
+                <label
+                  >Website
+                  <input
+                    type="text"
+                    name="website"
+                    tabindex="-1"
+                    autocomplete="off"
+                /></label>
+              </div>
+
+              <div class="field">
+                <label class="check">
+                  <input
+                    id="rsvp-confirm"
+                    type="checkbox"
+                    name="confirm"
+                    required
+                  />
+                  <span
+                    >I confirm that the information provided above is
+                    correct.</span
+                  >
+                </label>
+                <p id="err-confirm" class="field__error" hidden>
+                  Please tick the confirmation box.
+                </p>
+              </div>
+
+              <button
+                id="rsvp-submit"
+                type="submit"
+                class="btn-gold w-full justify-center"
+              >
+                <span class="btn-label"
+                  ><i data-lucide="send" class="h-4 w-4"></i> Submit RSVP</span
+                >
+                <span class="btn-loading" hidden
+                  ><span class="spinner" aria-hidden="true"></span>
+                  Sending…</span
+                >
+              </button>
+
+              <div
+                id="rsvp-status"
+                class="form-status"
+                role="status"
+                aria-live="polite"
+                hidden
+              ></div>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <!-- ===================== 14. FOOTER ===================== -->
+      <footer id="footer" class="footer">
+        <div
+          class="mx-auto flex max-w-3xl flex-col items-center px-6 text-center"
+        >
+          <svg class="footer__orn h-6 w-60" aria-hidden="true">
+            <use href="#orn-flourish" />
+          </svg>
+          <p class="mt-8 font-display italic text-cream/80">
+            THE PALACE AWAITS
+          </p>
+          <p class="mt-1 font-script text-4xl text-champagne sm:text-5xl">
+            An evening of splendor, a milestone of grace, and memories destined to endure.
+          </p>
+          <p class="mt-5 text-sm text-cream/70">
+            Until the palace doors open and we gather beneath its golden lights, may your days be
+            filled with grace and anticipation. Hoping to see you in my eighteenth celebration, thank you and Godbless us all.
+          </p>
+          <button type="button" class="btn-ghost mt-8 js-to-top">
+            <i data-lucide="arrow-up" class="h-4 w-4"></i> Back to Top
+          </button>
+          <svg class="mt-10 h-5 w-8 opacity-70" aria-hidden="true">
+            <use href="#orn-crown" />
+          </svg>
+          <p class="mt-3 text-xs tracking-widest text-cream/45">
+            © 2027 Jamila Francesca Catubay
+          </p>
+        </div>
+      </footer>
+    </div>
+    <!-- /#site-content -->
+
+    <!-- Background music (file + settings in CONFIG.music, script.js) -->
+    <audio id="bg-music" loop preload="auto"></audio>
+    <button
+      type="button"
+      id="music-toggle"
+      class="music-toggle"
+      aria-pressed="false"
+      aria-label="Play background music"
+    >
+      <span class="music-toggle__bars" aria-hidden="true"
+        ><i></i><i></i><i></i><i></i
+      ></span>
+      <span class="music-toggle__icon"><i data-lucide="music"></i></span>
+    </button>
+
+    <!-- Floating back-to-top -->
+    <button
+      type="button"
+      id="to-top"
+      class="to-top js-to-top"
+      aria-label="Back to top"
+    >
+      <i data-lucide="arrow-up"></i>
+    </button>
+
+    <!-- Lightbox -->
+    <div
+      id="lightbox"
+      class="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Photo viewer"
+      hidden
+    >
+      <button
+        type="button"
+        class="lb-btn lb-close"
+        data-lb="close"
+        aria-label="Close"
+      >
+        <i data-lucide="x"></i>
+      </button>
+      <button
+        type="button"
+        class="lb-btn lb-prev"
+        data-lb="prev"
+        aria-label="Previous photo"
+      >
+        <i data-lucide="chevron-left"></i>
+      </button>
+      <figure class="lb-figure">
+        <img id="lb-img" src="assets/images/gallery-1.svg" alt="" />
+        <figcaption>
+          <span
+            id="lb-caption"
+            class="font-script text-3xl text-champagne"
+          ></span
+          ><span
+            id="lb-counter"
+            class="block text-xs tracking-[0.3em] text-cream/60"
+          ></span>
+        </figcaption>
+      </figure>
+      <button
+        type="button"
+        class="lb-btn lb-next"
+        data-lb="next"
+        aria-label="Next photo"
+      >
+        <i data-lucide="chevron-right"></i>
+      </button>
+    </div>
+
+    <!-- Toast -->
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

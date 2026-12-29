@@ -1,0 +1,26 @@
+/*
+  Production Tailwind build input (optional).
+  See README.md → "Production Tailwind build".
+
+  npx @tailwindcss/cli -i ./tailwind/input.css -o ./tailwind.css --minify
+*/
+@import "tailwindcss";
+
+/* Scan the HTML and JS for class names */
+@source "../index.html";
+@source "../script.js";
+
+@theme {
+  --color-royal: #670D19;
+  --color-burgundy: #430711;
+  --color-velvet: #8B1727;
+  --color-champagne: #D6B46A;
+  --color-antique: #B08D45;
+  --color-ivory: #FFF8EC;
+  --color-cream: #F6EBDD;
+  --color-night: #1B090D;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-royal: "Cinzel", Georgia, serif;
+  --font-body: "Poppins", system-ui, sans-serif;
+  --font-script: "Great Vibes", cursive;
+}

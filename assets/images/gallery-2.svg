@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+<defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F5E3A8"/><stop offset=".5" stop-color="#D6B46A"/><stop offset="1" stop-color="#B08D45"/></linearGradient><radialGradient id="bg" cx="50%" cy="38%" r="80%"><stop offset="0" stop-color="#8B1727"/><stop offset=".55" stop-color="#670D19"/><stop offset="1" stop-color="#2A0A10"/></radialGradient>
+<pattern id="p" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M14 0 L28 14 L14 28 L0 14Z" fill="none" stroke="#D6B46A" stroke-opacity=".08"/></pattern></defs>
+<rect width="600" height="900" fill="url(#bg)"/><rect width="600" height="900" fill="url(#p)"/>
+<rect x="18" y="18" width="564" height="864" fill="none" stroke="url(#gold)" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="28" y="28" width="544" height="844" fill="none" stroke="url(#gold)" stroke-opacity=".25"/>
+<g transform="translate(300.0 420.0)" opacity=".85"><path d="M0-60 L14-14 L60 0 L14 14 L0 60 L-14 14 L-60 0 L-14-14Z" fill="none" stroke="url(#gold)" stroke-width="3"/><circle r="8" fill="url(#gold)"/></g>
+<text x="300.0" y="560.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="27" fill="#E9CF8A" letter-spacing="3">MEMORY 02</text>
+<text x="300.0" y="595.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#F6EBDD" fill-opacity=".6">Replace assets/images/gallery-2.svg</text>
+</svg>
