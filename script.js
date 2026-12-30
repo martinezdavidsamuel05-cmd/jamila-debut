@@ -82,7 +82,7 @@ const CONFIG = {
       names: [
         "MRS. MARIAM RAMOS",
         "MR. PAOLO ANDRADA",
-        "MRS. MELISSA ANDRADA",
+        "MRS. MELISSA SUMALINOG",
         "MR. HENRY CACAS",
         "MR. AND MRS. JOSE MARUCUT JR. AND MA. CLARICE MARUCUT",
         "MS. KATHERINE ROSE CADHIT",
