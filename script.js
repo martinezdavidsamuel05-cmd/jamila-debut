@@ -15,7 +15,7 @@ const CONFIG = {
     startISO: "2027-01-24T18:00:00+08:00",
     durationHours: 5, // used for the calendar file's end time
     dateLabel: "Sunday, January 24, 2027",
-    timeLabel: "4:00 - 8:00PM", // shown on the page — e.g. '5:30 PM'
+    timeLabel: "4:00 - 8:00 p.m.", // shown on the page — e.g. '5:30 PM'
     description:
       "Join us as Jamila Francesca Catubay celebrates her 18th birthday. Theme: Royal Red · Dress code: Semi-formal.",
   },
@@ -58,7 +58,7 @@ const CONFIG = {
       names: [
         "MR. RIZALINO CATUBAY",
         "MR. ROSELITO MANAHAN",
-        "MR. LEOPOLDO GARCIA II.",
+        "MR. LEOPOLDO GARCIA II",
         "MR. KEMWEL JOHN OCLARAY",
         "MR. JERICHO MANAHAN",
         "MR. JOSHUA MANAHAN",
@@ -141,7 +141,7 @@ const CONFIG = {
         "MS. VANEZZA MELENDREZ",
         "MS. JANNELA PALADIN",
         "MR. AND MRS. CHRISTOPHER LARAQUEL AND LIZA LARAQUEL",
-        "MR. AND MS. RANIEL CARAMAT AND MICHELLE SHINYO",
+        "MR. RANIEL CARAMAT AND MS.MICHELLE SHINYO",
         "MR. AND MRS. ROGER RIVERA AND NOERINE RIVERA",
         "MR. AND MRS. JOEY ALFANTE AND MAELINE ALFANTE",
         "MR. AND MRS. SHERWIN MAMPUSTI AND ANALYN MAMPUSTI",
