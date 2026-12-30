@@ -24,7 +24,7 @@ const CONFIG = {
     name: "MAX’S SCOUT TUAZON — MAXIMO FUNCTION ROOM",
     address: "21 Scout Tuazon Street, Diliman, Quezon City, 1103 Metro Manila",
     description:
-      "An elegant ballroom setting prepared for an evening of grace and celebration. Replace this text with a short description of the venue — parking, landmarks, or how to find the function room.",
+      "An elegant ballroom setting prepared for an evening of grace and celebration. Parking, landmarks, or how to find the function room.",
     // EITHER paste a full Google Maps link here (from Google Maps → Share → Copy link)…
     directionsUrl: "https://maps.app.goo.gl/NKUFYkAaSpLbLVwD8",
     // …OR leave directionsUrl empty and type the place to navigate to (name + city works best).
